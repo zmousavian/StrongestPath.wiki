@@ -33,9 +33,9 @@ All you need to get started is Cytoscape 3.x and the StrongestPath app!
 <!-- 3- More detailed information can be found in the Installation Section. -->
 
 3- Open Cytoscape and install the StrongestPath app by:
-Apps -> App Manager -> Install from file
+Apps -> App Manager -> Install from file.
 Then browse to the location you downloaded the StrongestPath app.
 
 4- Run the plugin, which is under Apps menu.
 
-* You can find the instruction on how to run the app [here](https://github.com/strpaths/release/wiki/How-to-run-the-app).
+* You can find the instruction on how to run the app [here](https://github.com/zmousavian/StrongestPath/wiki/How-to-run-the-app!).
