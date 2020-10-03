@@ -7,21 +7,19 @@
 3- The users can use the application either with their own data or with default datasets provided along with the app. 
 * Whenever the user start the application, if the internet connection would be available, the list of supporting species by the application will be updated and the user can easily and quickly access to the all available databases for the selected species by only clicking on the **Download/Update Databases** button. In each run of the application, firstly the built-in databases of the selected species should be loaded in the application by pressing the **Loading Databases** button.
 
-![UserProvidedDatabase](https://cloud.githubusercontent.com/assets/6417359/8390900/f32e5052-1cbf-11e5-87b0-d7e23281452a.png)
+![Select Database](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Select%20Database.png)
 
 * The users can access their own data in the application by selecting the annotation file and the network file, and pressing the **Load local databases** button.
 
-![DatabaseSelection](https://cloud.githubusercontent.com/assets/6417359/8391667/98bb619e-1cdf-11e5-8157-6c87564f5b8b.png)
-
-* The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation table with two columns looks like the following: 
+* The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation file with two columns looks like the following: 
     
-    `gene_identifier_1	gene_identifier_2`
+    `gene_identifier_1    gene_identifier_2`
    
- `wnt3a	89780`
+     `wnt3a    89780`
 
- `bcl9	607`
+     `bcl9    607`
 
-* The network file should be imported as a _Tab-delimited_ text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is a value between 0 and 1. Therefore, a network table looks like the following: 
+* The network file should be imported as a _Tab-delimited_ text files which contains three columns: source, target and confidence_score. The value of confidence_score represents the probability of interaction between source and target which is a value between 0 and 1. Therefore, a network file looks like the following: 
    
      `source	target	confidence_score`
 
