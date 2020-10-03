@@ -54,7 +54,7 @@ Given two sets of proteins, our goal is to identify the strongest path connectin
 
 The user can discover a network containing the interactions between a list of input genes and then expand this network by adding a number of close neighbours to the network based on the confidence score of their interactions with the current genes in the network.
 
-![Select Database](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Expand.png)
+![Expand](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Expand.png)
 
 1- You can either submit a comma-separated list of genes in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
@@ -63,4 +63,16 @@ The user can discover a network containing the interactions between a list of in
 3- The **Show Network** button searches for a network of interactions among input genes based on the interactions reported in the selected databases. If the user select more than one database, the network associated with each database is shown in Cytoscape separately. 
 
 4- Each of the output networks can be expanded by a number of close neighbours by clicking the **Expand Network** button.
+
+## Regulatory Path
+
+In order to answer whether there is any activator/inhibitor regulatory path between source genes, encoding transcription factors, and target genes, the user can use the Regulatory Path panel.
+
+![Regulatory Path](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Regulatory%20Path.png)
+
+1- Source and target genes can be inputted to the application as same as the Strongest Path panel. 
+
+2- Currently, only TRRUST database is available in the application for finding regulatory paths, but more databases would be added to the application in future. TRRUST is an experimentally validated database containing human TF-target links with mode of regulation information. 
+
+3- After pressing the **Show Regulatory Path** button, the application computes the regulatory paths with the selected mode of regulation between source and target genes, based on the available information in the TRRUST database.
 
