@@ -1,6 +1,6 @@
 # App, How To!
 
-1- First of all you need to install the app. Please find installation instructions [here](https://github.com/strpaths/release/wiki#quick-start---demo).
+1- First of all you need to install the app. Please find installation instructions [here](https://github.com/zmousavian/StrongestPath/wiki).
 
 2- After running Cytoscape 3.X, you can find the StrongestPath app in submenu **Apps->StrongestPath**.
 
