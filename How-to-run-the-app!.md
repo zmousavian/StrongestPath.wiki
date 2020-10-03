@@ -52,30 +52,15 @@ Given two sets of proteins, our goal is to identify the strongest path connectin
 
 ## Expand
 
-In this section you are able to view the subnetwork of specific genes in the selected databases. Moreover, you could expand the network and add new genes to the network based on the confidence of their connections with the current genes in the network.
+The user can discover a network containing the interactions between a list of input genes and then expand this network by adding a number of close neighbours to the network based on the confidence score of their interactions with the current genes in the network.
 
-### Step 1: Show network
+![Select Database](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Expand.png)
 
-1- Enter genes in the first panel. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
+1- You can either submit a comma-separated list of genes in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
-2- Then select the databases in the second panel. Note that if you selected your own database at the first step, this section would be disabled.
+2- After choosing the network type, a list of loaded networks in the application, is given for selection.
 
-3- Click on `Show network`.
+3- The **Show Network** button searches for a network of interactions among input genes based on the interactions reported in the selected databases. If the user select more than one database, the network associated with each database is shown in Cytoscape separately. 
 
-![ShowNetwork](https://cloud.githubusercontent.com/assets/6417359/8390941/27d54a16-1cc2-11e5-94f0-33efd579c260.png)
+4- Each of the output networks can be expanded by a number of close neighbours by clicking the **Expand Network** button.
 
-Sample output:
-
-![OutputShowNetwork](https://cloud.githubusercontent.com/assets/6417359/8390945/752ef208-1cc2-11e5-88e9-c47dbcca94c6.png)
-
-### Step 2: Expand network
-
-1- In the third panel, enter the number of new genes that you want to be added to the network.
-
-2- Click on `Expand by confidences`.
-
-![ExpandNetwork](https://cloud.githubusercontent.com/assets/6417359/8391709/0a6a57b8-1ce1-11e5-9b8d-776f5d4a5635.png)
-
-Sample output:
-
-![OutputExpandNetwork](https://cloud.githubusercontent.com/assets/6417359/8391718/3640cc64-1ce1-11e5-9f96-9df381a8cc8a.png)
