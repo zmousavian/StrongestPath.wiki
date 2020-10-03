@@ -4,12 +4,17 @@
 
 2- After running Cytoscape 3.X, you can find the StrongestPath app in submenu **Apps->StrongestPath**.
 
-3- The users can use the application either with their own data or with default datasets provided along with the app. 
-* Whenever the user start the application, if the internet connection would be available, the list of supporting species by the application will be updated and the user can easily and quickly access to the all available databases for the selected species by only clicking on the **Download/Update Databases** button. In each run of the application, firstly the built-in databases of the selected species should be loaded in the application by pressing the **Loading Databases** button.
+3- This app has four tabs **Select Databases** , **Strongest Path** , **Expand** and **Regulatory Path**.
+
+## Select Databases
+
+The users can use the application either with their own data or with default datasets provided along with the app:
 
 ![Select Database](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Select%20Database.png)
 
-* The users can access their own data in the application by selecting the annotation file and the network file, and pressing the **Load local databases** button.
+1- Whenever the user start the application, if the internet connection would be available, the list of supporting species by the application will be updated and the user can easily and quickly access to the all available databases for the selected species by only clicking on the **Download/Update Databases** button. In each run of the application, firstly the built-in databases of the selected species should be loaded in the application by pressing the **Loading Databases** button.
+
+2- The users can access their own data in the application by selecting the annotation file and the network file, and pressing the **Load local databases** button.
 
 * The annotation file should be imported as a _Tab-delimited_ text files which contains at least one column: gene_identifier_1. More types of gene identifiers are optional in this format. Therefore, an annotation file with two columns looks like the following: 
     
@@ -27,11 +32,9 @@
 
 * One row in an annotation table file represents a gene by various types of identifiers. All genes of network should be introduced in rows of this file and each type of gene identifiers can be used for representing genes in the network file.
 
-4- This app has two tabs **Strongest Path** and **Expand**.
-
 ## Strongest Path
 
-In this section, app finds and illustrates the strongest path from the **source genes** to the **destination genes**.
+Given two sets of proteins, our goal is to identify the strongest path connecting at least one protein of the **source genes** to one protein of the **destination genes**. In this section, the app finds and illustrates the strongest path from the **source genes** to the **destination genes**.
 
 ![StrongestPath1](https://cloud.githubusercontent.com/assets/6417359/8390915/910185f6-1cc0-11e5-99ea-47203d8fdf68.png)
 
