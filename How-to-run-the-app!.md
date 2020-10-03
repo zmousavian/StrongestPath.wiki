@@ -34,29 +34,21 @@ The users can use the application either with their own data or with default dat
 
 ## Strongest Path
 
-Given two sets of proteins, our goal is to identify the strongest path connecting at least one protein of the **source genes** to one protein of the **destination genes**. In this section, the app finds and illustrates the strongest path from the **source genes** to the **destination genes**.
+Given two sets of proteins, our goal is to identify the strongest path connecting at least one protein of the **source genes** to one protein of the **target genes**. 
 
-![StrongestPath1](https://cloud.githubusercontent.com/assets/6417359/8390915/910185f6-1cc0-11e5-99ea-47203d8fdf68.png)
+![Strongest Path](https://github.com/zmousavian/StrongestPath/blob/main/Figures/Strongest%20Path.png)
 
-1- Enter your source and destination genes in first two panels. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
+1- A comma-separated list of source genes and target genes can be given as input to the application by entering any accession gene identifier supporting in the application. You could either submit your gene list in the text box or upload a text file that contains list of genes (one gene per line). The later option is proposed if you want to enter too many genes for analysis.
 
-2- Then select the databases in the third panel. Note that if you selected your own database at the first step, this section would be disabled. 
+2- By choosing a network type from one of the default types, a list of networks of that type, supporting in the application, is displayed for selection. 
 
-3- Use the sliding bar in the last panel to accept more paths based the differences between their confidence and the strongest path confidence. If you set the sliding bar to 0 then only the strongest path (the path with the maximum confidence product will be found and shown). If you set the sliding bar to a greater value, you allow the paths with lower confidences than the strongest path's confidence, to be shown. Basically, the greater the value of the sliding bar, the more paths will be found.
+3- Before any search, at least one source gene, one target gene and one network must be selected by the user.
 
-4- Click on `View results` to see the graph that illustrates the most confident paths from source genes to destination genes in the PPI networks of the selected databases.
+4- The user can find the sub-optimal strongest paths between source and target nodes, by increasing the threshold value defined on the sliding bar. If you set the sliding bar to 0 then only the strongest path, the path with the maximum confidence product will be found and shown. If you set the sliding bar to a greater value, you allow the paths with lower confidences than the strongest path's confidence, to be shown. Basically, the greater the value of the sliding bar, the more paths will be found.
 
-Sample output:
+5- By selecting the sparse option, although all proteins that appear on at least one strongest path are displayed, all strongest paths are not displayed, which saves running time and makes the output network sparse.
 
-![OutputStrongestPath1](https://cloud.githubusercontent.com/assets/6417359/8390923/e752901c-1cc0-11e5-9114-9bfded3eaf45.png)
-
-In the current setting, if you change the sliding bar from 0 to a greater value for example 0.06 as shown below:
-
-![StrongestPath2](https://cloud.githubusercontent.com/assets/6417359/8390931/c4824874-1cc1-11e5-91a9-c9d245fc40f1.png)
-
-More paths will be found as follows:
-  
-![OutputStrongestPath2](https://cloud.githubusercontent.com/assets/6417359/8391732/90d7671e-1ce1-11e5-807c-d9221c047366.png)
+6- The **Show Strongest Path** button searches for the strongest paths between the source and target nodes in the selected networks, and the output of each selected network is shown in Cytoscape as a separate network.
 
 ## Expand
 
