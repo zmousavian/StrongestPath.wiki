@@ -2,27 +2,8 @@ StrongestPath is a Cytoscape 3.0 application that enables to look for one or mor
 
 ![AppLogo](https://cloud.githubusercontent.com/assets/6417359/8391749/8c16ec44-1ce2-11e5-9e04-7fe1eaa7a255.png)
 
-## Requirements
 
-#### Running
-* Cytoscape version 3.x.
-
-#### Compiling Java code 
-* [Balloon tooltip java library](https://balloontip.java.net)
-* Cytoscape 3.x jar file.
-
-Both are included in the project files under `lib` folder.
-
-
-## How to compile
-
-Please run the following commands in the same directory as the `.java` files are located.
-```
-javac -source 1.6 -cp ".:./lib/*" *.java
-jar cfm StrongestPath.jar META-INF/MANIFEST.MF *.class
-```
-
-## Quick Start - Demo
+## Quick Start
 
 All you need to get started is Cytoscape 3.x and the StrongestPath app!
 
